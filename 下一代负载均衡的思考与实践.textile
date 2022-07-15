@@ -33,7 +33,7 @@
 web页面方式：
 ![image](https://user-images.githubusercontent.com/104561610/179130990-184f72b6-59ac-48bc-a064-ac12281ff59a.png)
 Yaml文件方式：
-![image](https://user-images.githubusercontent.com/104561610/179131014-d4f628ba-5b0f-4dcb-8a2a-fd2524dfabae.png)
+!https://user-images.githubusercontent.com/104561610/179131126-bc8cf251-c4bf-4f4b-95dc-fd94a1771763.png(www)!![image](https://user-images.githubusercontent.com/104561610/179131604-bf74f2f9-afa1-4075-bfe9-3f7e079e5633.png)
 
 六. 未来发展
 合页(Parasaus)已经在一些公司试用，发挥价值。但为了让其更快成长和服务更多人，我们选择将其开源。开源是软件项目最大的混沌工程，也是最有效的反脆弱措施。基于此，我们将合页进行开源，并将其捐献给NextArch基金会，希望能够借助基金会和社区的力量发展壮大。同时，也希望有兴趣的同学联系我们（349317925@163.com），共同成长。
