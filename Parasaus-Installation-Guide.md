@@ -38,7 +38,7 @@ Get Started
   1. docker exec -it docker_id /bin/bash 
   
   2. vi /workdir/devops/parasaus/init_config.py and save it. for example:
-  
+```python
      init_config = {
                "virtual_ip":["192.168.9.3", "192.168.9.9"],
                "etcd":{'ip':"10.13.5.16",'port':2379},
@@ -52,10 +52,10 @@ Get Started
                         "vip":[]
                    }
                }
-               }
-               
+               }            
+```
      notice: option "vip" must be null
-  
+
   3. input "paractl init cluster". if you receive some successful messages, ok, congratulations! there is a production-ready loadbalancer for you!
 
   4. vi /workdir/devops/parasaus/service/xxx.yaml and save it
