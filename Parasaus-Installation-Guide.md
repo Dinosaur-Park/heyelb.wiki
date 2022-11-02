@@ -1,7 +1,7 @@
 Get Started
 ----------------------------
 
-Prepare
+**Prepare**
 
   1. one managment server and N(minimal is 2) worker nodes
 
