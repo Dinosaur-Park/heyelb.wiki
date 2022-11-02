@@ -11,7 +11,7 @@ Prepare
      
      * CentOS 7.9 (have to)
 
-Installation
+**Installation**
 
   1. setup yum repo on all servers and nodes, it have to include all CentOS 7.9 packages and docker
 
@@ -33,7 +33,7 @@ Installation
 
      * docker run -v /workdir/stage/init_config.py:/workdir/devops/parasaus/init_config.py -v /workdir/stage/service:/workdir/devops/parasaus/service/ -v /workdir/stage/etcd/default.etcd:/default.etcd -p 2379:2379 -p 2380:2380 -it -d parasaus:v9 /bin/bash --restart=always
 
-Getting started
+**Configuration**
 
   1. docker exec -it docker_id /bin/bash 
   
